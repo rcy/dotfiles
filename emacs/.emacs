@@ -452,6 +452,7 @@
   (global-company-mode)
   (setq company-idle-delay 0)
   (setq company-selection-wrap-around t)
+  (setq company-global-modes '(not yrc-mode))
   (company-tng-mode)
   )
 
@@ -523,6 +524,11 @@
               ("C-M-p" . copilot-previous-completion))
   :init
   (setq copilot-indent-offset-warning-disable t))
+
+(use-package yrc
+  :vc (:url "https://github.com/rcy/yrc"
+       :lisp-dir "contrib/emacs"
+       :rev :newest))
 
 ;; minuet: LLM inline completion (https://github.com/milanglacier/minuet-ai.el)
 ;; Manually triggered so it doesn't compete with copilot's auto overlay.

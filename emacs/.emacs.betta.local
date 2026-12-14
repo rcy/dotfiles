@@ -1,2 +1,4 @@
 (set-frame-font ":pixelsize=16")
 (load-theme 'deeper-blue)
+
+(setq yrc-url "ws://bricks:7020/ws")
